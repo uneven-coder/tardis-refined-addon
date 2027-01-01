@@ -23,7 +23,9 @@ destination. Friends nearby see the rifts and the landing from outside.
 ![The rift, shown over a test pattern](assets/rift.gif)
 
 The rift has no texture of its own. It is simulated glass that bends whatever is behind it, shown here over a test
-pattern.
+pattern. Or pick the crystal geode instead, under **RIFT** on the TARDIS's monitor, next to its shell and vortex:
+
+![The crystal geode rift, shown over a test pattern](assets/rift-crystal.gif)
 
 **A sonic that does things.** Hold **Left Alt** with any screwdriver in your hand, point at a function and let go.
 
@@ -37,8 +39,8 @@ pattern.
 - **ME network:** right-click an AE2 Wireless Access Point to link it, then open a crafting terminal from any dimension.
 - **Build:** click two corners of an Astral Manipulator pattern, without needing the Manipulator.
 
-The middle of the wheel puts the current function away. There are four more screwdriver designs to make at a smithing
-table, which all do the same things.
+The middle of the wheel puts the current function away. There are six more screwdriver designs to make at a smithing
+table, which all do the same things. Two of them move in use: the echo's veins pulse and the cane's crystal rises.
 
 **Your TARDIS comes when called.** `/tardis_refined summon` works without op, for a TARDIS you own or hold a key to, and
 calling it with the key no longer uses the key up. Whoever cuts a new TARDIS open owns it. One without an owner goes to

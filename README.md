@@ -25,6 +25,28 @@ destination. Friends nearby see the rifts and the landing from outside.
 The rift has no texture of its own. It is simulated glass that bends whatever is behind it, shown here over a test
 pattern.
 
+**A sonic that does things.** Hold **Left Alt** with any screwdriver in your hand, point at a function and let go.
+
+![The sonic's first wheel, and the one for a TARDIS](assets/sonic.png)
+
+- **Interact** from up to 16 blocks away: open doors (iron ones too), work levers and buttons, shatter glass, set off TNT
+  and creepers, switch lamps, grow plants.
+- **Scan** a creature, a block and what is in it, the ores around you, or the way to the nearest Root Plant and zeiton.
+- **TARDIS:** call it, fly it to a saved stop, work its door, lock, brake and refuelling, or watch it from outside. With
+  more than one, you pick from a list sorted by distance.
+- **ME network:** right-click an AE2 Wireless Access Point to link it, then open a crafting terminal from any dimension.
+- **Build:** click two corners of an Astral Manipulator pattern, without needing the Manipulator.
+
+The middle of the wheel puts the current function away. There are four more screwdriver designs to make at a smithing
+table, which all do the same things.
+
+**Your TARDIS comes when called.** `/tardis_refined summon` works without op, for a TARDIS you own or hold a key to, and
+calling it with the key no longer uses the key up. Whoever cuts a new TARDIS open owns it. One without an owner goes to
+the first person who opens the sonic's wheel inside it.
+
+**Your base comes with you.** Run an ME cable to the inside of the door and land with another touching the shell, and the
+two AE2 networks are one until you take off. Only one of them can have a controller.
+
 **Xaero's maps.** Right-click the world map to send the TARDIS there, and see where it is. Optional.
 
 ## Installing
@@ -32,7 +54,7 @@ pattern.
 1. Get `trhelm-x.y.z.jar` from the [latest release](https://github.com/uneven-coder/tardis-refined-addon/releases/latest).
 2. Put it in the `mods` folder, **on the server and on every player's game**.
 
-You also need TARDIS Refined 2.1.7 or newer.
+You also need TARDIS Refined 2.1.7 or newer. Applied Energistics 2 and Xaero's maps are optional.
 
 ## It updates itself
 
@@ -45,4 +67,5 @@ It only contacts GitHub, only downloads from this repository, and checks the fil
 ## Credits
 
 TARDIS Refined is by its own authors, and this addon isn't affiliated with them. The time rotor and instrument panels on
-the helm are drawn from their console using the copy in your own game. None of their files are included here.
+the helm, and the pictures on the sonic's wheel, are drawn from the models in your own game. None of those files are
+included in the mod.

@@ -42,6 +42,15 @@ pattern. Or pick the crystal geode instead, under **RIFT** on the TARDIS's monit
 The middle of the wheel puts the current function away. There are six more screwdriver designs to make at a smithing
 table, which all do the same things. Two of them move in use: the echo's veins pulse and the cane's crystal rises.
 
+**One of them is an energy can** (from 0.6.0). Swap a screwdriver's design with an amethyst shard and sugar. It comes
+apart to work, sulks when there is nothing to work on, and fidgets while you hold it.
+
+![The can while held, in use, and with nothing to use it on](assets/sonic-can.gif)
+
+It has a chameleon circuit: pick one of seven flavours on the wheel, each with its own label, drink and sound.
+
+![Choosing each of the seven flavours](assets/sonic-can-flavours.gif)
+
 **Your TARDIS comes when called.** `/tardis_refined summon` works without op, for a TARDIS you own or hold a key to, and
 calling it with the key no longer uses the key up. Whoever cuts a new TARDIS open owns it. One without an owner goes to
 the first person who opens the sonic's wheel inside it.

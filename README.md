@@ -12,9 +12,10 @@ Get it from the [pack release](https://github.com/uneven-coder/tardis-refined-ad
 - **Updates and adds mods.** It looks when the game starts and every ten minutes. The title screen shows the download and
   asks for a restart. A server does it in the background and uses the new mods from its next start.
 - **Follows the server.** A Forge mod added to the pack's server reaches every player by itself, from the server, and goes
-  again when the server drops it. Mods made only for servers stay there.
-- **Reloads on command.** An operator types `/packsync reload` on the server. Recipes, loot and quests reload live. If
-  mods changed, there is a countdown and the server restarts. Players see a progress bar, get the new mods, and are put
+  again when the server drops it. Server tools such as LuckPerms, Chunky and TAB stay there: it finds out by itself which
+  those are. `/packsync mods` shows it, and `/packsync players <mod> give`, `keep` or `auto` changes it.
+- **Reloads on command.** An operator types `/packsync reload` on the server. Recipes, loot and quests reload live, and so
+  do new mods that only add commands or react to events, like Chunky and TAB. If other mods changed, there is a countdown and the server restarts. Players see a progress bar, get the new mods, and are put
   back on the server by themselves. Their game reopens if it has to, which needs the Modrinth app; elsewhere they press
   Play. Whatever runs the server has to start it again after an unexpected stop, as AMP can. `/packsync restart` always
   restarts, and `/packsync cancel` stops the countdown.

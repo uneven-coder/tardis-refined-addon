@@ -15,10 +15,15 @@ Get it from the [pack release](https://github.com/uneven-coder/tardis-refined-ad
   again when the server drops it. Server tools such as LuckPerms, Chunky and TAB stay there: it finds out by itself which
   those are. `/packsync mods` shows it, and `/packsync players <mod> give`, `keep` or `auto` changes it.
 - **Reloads on command.** An operator types `/packsync reload` on the server. Recipes, loot and quests reload live, and so
-  do new mods that only add commands or react to events, like Chunky and TAB. If other mods changed, there is a countdown and the server restarts. Players see a progress bar, get the new mods, and are put
-  back on the server by themselves. Their game reopens if it has to, which needs the Modrinth app; elsewhere they press
-  Play. Whatever runs the server has to start it again after an unexpected stop, as AMP can. `/packsync restart` always
-  restarts, and `/packsync cancel` stops the countdown.
+  do new mods that only add commands or react to events, like Chunky and TAB. For all others, a second server loads the
+  new mods in the background while everyone keeps playing, and so does a second, hidden game for each player. Then they
+  take over, and players are back on the server after a short break. If the new server fails to load, nothing changes.
+  - This needs free memory for two: about 4.5 GB for a game, and for a server as much as it may use. Without it, the
+    server restarts after a countdown, or the player's game reopens, which needs the Modrinth app; elsewhere they press
+    Play. A server that restarts has to be started again by whatever runs it after an unexpected stop, as AMP can.
+  - `/packsync restart` swaps or restarts in any case, and `/packsync cancel` calls it off.
+- **Fixes two faults at the start.** Forge now and then forgets to tell a mod something while the game loads, which crashed
+  ExtendedAE, and joining a server could hang at "Logging in".
 - **Undoes bad updates.** If the game fails to start twice after an update, the new mods are switched off and the old ones
   come back.
 - **Adds the server** to the multiplayer list.

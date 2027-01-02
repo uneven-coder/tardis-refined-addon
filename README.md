@@ -67,13 +67,18 @@ two AE2 networks are one until you take off. Only one of them can have a control
 
 You also need TARDIS Refined 2.1.7 or newer. Applied Energistics 2 and Xaero's maps are optional.
 
-## It updates itself
+## It updates your whole modpack
 
-This is a mod for a group of friends, so everyone has to be on the same version. Each time the game or server starts, it
-checks the releases here, and downloads a newer version if there is one. **The new version is used from the next
-start**, and the game asks you to restart when one is ready. There is no setting to turn this off.
+This is a mod for a group of friends, so everyone has to be on the same versions. It comes with a second mod, **Pack
+Sync**, which follows [the pack](https://github.com/uneven-coder/tardis-refined-addon/releases/tag/pack) published here:
 
-It only contacts GitHub, only downloads from this repository, and checks the file's checksum before using it.
+- It updates the mods you have, **and adds the ones you're missing**, including mods other than this one.
+- It adds our server to your multiplayer list, once.
+- It downloads while you play, and the new versions are used **from the next start**. The title screen tells you when.
+
+If that isn't what you want, don't install this. To keep a single mod out, rename its jar so it ends in `.disabled`.
+
+It contacts GitHub for the list, downloads from there, Modrinth and FTB's own server, and checks every file's checksum.
 
 ## Credits
 

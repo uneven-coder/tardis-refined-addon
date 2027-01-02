@@ -13,6 +13,11 @@ Get it from the [pack release](https://github.com/uneven-coder/tardis-refined-ad
   asks for a restart. A server does it in the background and uses the new mods from its next start.
 - **Follows the server.** A Forge mod added to the pack's server reaches every player by itself, from the server, and goes
   again when the server drops it. Mods made only for servers stay there.
+- **Reloads on command.** An operator types `/packsync reload` on the server. Recipes, loot and quests reload live. If
+  mods changed, there is a countdown and the server restarts. Players see a progress bar, get the new mods, and are put
+  back on the server by themselves. Their game reopens if it has to, which needs the Modrinth app; elsewhere they press
+  Play. Whatever runs the server has to start it again after an unexpected stop, as AMP can. `/packsync restart` always
+  restarts, and `/packsync cancel` stops the countdown.
 - **Undoes bad updates.** If the game fails to start twice after an update, the new mods are switched off and the old ones
   come back.
 - **Adds the server** to the multiplayer list.
